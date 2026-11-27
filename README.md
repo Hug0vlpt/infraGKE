@@ -3,10 +3,10 @@
 Team 6 Members :
 > First name . Last name
 
-Adrien . Le Mée Moret
-Hugo . Volpato
-Lucas . Torrecillos
-Augustin . Contal
+Adrien . Le Mée Moret |
+Hugo . Volpato |
+Lucas . Torrecillos |
+Augustin . Contal |
 Lisa . Robles
 
 ## Steps :
