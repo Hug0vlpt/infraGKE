@@ -1,0 +1,183 @@
+<mxfile host="localhost">
+  <diagram name="Page-1" id="bftDVNmKI_nXbegYIf9o">
+    <mxGraphModel dx="757" dy="901" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="90" width="105" x="95" y="879" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-7" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;startSize=23;fillColor=#ffe6cc;strokeColor=#d79b00;" value="User Laptops" vertex="1">
+          <mxGeometry height="236" width="770" x="40" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-37" parent="PQWFYQZCR_ROS43Q9JkL-7" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#004C99;" value="yml files" vertex="1">
+          <mxGeometry height="30" width="60" x="77.5" y="127" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-3" parent="PQWFYQZCR_ROS43Q9JkL-7" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="170" x="50" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-4" parent="PQWFYQZCR_ROS43Q9JkL-7" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Terminal&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="105" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-1" parent="PQWFYQZCR_ROS43Q9JkL-7" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="250" y="137" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-2" parent="PQWFYQZCR_ROS43Q9JkL-7" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Our Team&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="265" y="152" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-24" edge="1" parent="PQWFYQZCR_ROS43Q9JkL-7" source="PQWFYQZCR_ROS43Q9JkL-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="PQWFYQZCR_ROS43Q9JkL-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points" />
+            <mxPoint x="390" y="-74" as="sourcePoint" />
+            <mxPoint x="440" y="-124" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5YHBPE75F7qzREgUJiRS-12" connectable="0" parent="PQWFYQZCR_ROS43Q9JkL-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="use" vertex="1">
+          <mxGeometry relative="1" x="0.1703" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-5" parent="PQWFYQZCR_ROS43Q9JkL-7" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="210" x="304" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-6" parent="PQWFYQZCR_ROS43Q9JkL-7" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Browse Google Cloud Plateform Project&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="339" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-25" edge="1" parent="PQWFYQZCR_ROS43Q9JkL-7" source="PQWFYQZCR_ROS43Q9JkL-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="PQWFYQZCR_ROS43Q9JkL-5" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.1425" as="geometry">
+            <Array as="points" />
+            <mxPoint x="695" y="176" as="sourcePoint" />
+            <mxPoint x="590" y="66" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5YHBPE75F7qzREgUJiRS-13" connectable="0" parent="PQWFYQZCR_ROS43Q9JkL-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="use" vertex="1">
+          <mxGeometry relative="1" x="-0.1056" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-9" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Google Cloud Plateform" vertex="1">
+          <mxGeometry height="637" width="770" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-18" parent="PQWFYQZCR_ROS43Q9JkL-9" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="190" x="50" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-44" parent="PQWFYQZCR_ROS43Q9JkL-9" style="swimlane;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;span style=&quot;font-weight: 400;&quot;&gt;Kubernetes Cluster&lt;/span&gt;" vertex="1">
+          <mxGeometry height="420" width="680" x="60" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-43" parent="PQWFYQZCR_ROS43Q9JkL-44" style="swimlane;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;span style=&quot;font-weight: 400;&quot;&gt;Nodes&lt;/span&gt;" vertex="1">
+          <mxGeometry height="280" width="480" x="180" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-47" parent="PQWFYQZCR_ROS43Q9JkL-43" style="swimlane;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;span style=&quot;font-weight: 400;&quot;&gt;Pods&lt;/span&gt;" vertex="1">
+          <mxGeometry height="220" width="300" x="159" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-50" parent="PQWFYQZCR_ROS43Q9JkL-47" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="2 to 6 pods with autoscaling.&amp;nbsp;&lt;div&gt;50% CPU utilisation targeted.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Each pods are given a private address.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;The containerzied app runs inside each pod.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;The Deployment describes the pods and Service provides a way to reach the pods. These are defined in kubernetes.yml.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="261" x="20" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-52" parent="PQWFYQZCR_ROS43Q9JkL-43" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="Pulls the Artifact Registry image and run it as a container in its pod(s).&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Supply the computed resources, CPU and memory to the pods.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Contains services such as kubelet, containerd or kube-proxy to host the pods.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="220" width="125" x="20" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-51" parent="PQWFYQZCR_ROS43Q9JkL-44" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;div&gt;Project name : tp8-assignment-kubernetes&lt;/div&gt;&lt;div&gt;Zone : europe-west9-a&lt;/div&gt;&lt;div&gt;Nodes : 2&lt;/div&gt;&lt;div&gt;Machine type: e2-medium disk type: pd-standard&lt;/div&gt;&lt;div&gt;disk size: 30GB&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Kubernetes API server is handling the commands.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Runs&amp;nbsp;&lt;span style=&quot;text-align: center; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Horizontal Pods Autoscaling (HPA) for Autoscaling pods. It is defined in hpa.yml.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;ConfigMaps and Secrets are stored in the control pane and referenced to be accessed from the images." vertex="1">
+          <mxGeometry height="330" width="150" x="10" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="0CR_xGPQwrgrwDi-pvdG-1" parent="PQWFYQZCR_ROS43Q9JkL-44" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;LoadBalancer&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="243" x="417" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-48" parent="PQWFYQZCR_ROS43Q9JkL-9" style="swimlane;whiteSpace=wrap;html=1;startSize=23;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;span style=&quot;font-weight: 400;&quot;&gt;Artifact Registry&lt;/span&gt;" vertex="1">
+          <mxGeometry height="69" width="575" x="145" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-49" parent="PQWFYQZCR_ROS43Q9JkL-48" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Store the Docker image | Project name : tp8-assignment-kubernetes |&amp;nbsp; Image name : app-img:v2 | Zone : europe-west9 (Paris)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="544" x="15" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="5YHBPE75F7qzREgUJiRS-1" parent="PQWFYQZCR_ROS43Q9JkL-9" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;app-img&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="50" x="72" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="5YHBPE75F7qzREgUJiRS-3" edge="1" parent="PQWFYQZCR_ROS43Q9JkL-9" source="PQWFYQZCR_ROS43Q9JkL-43" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="5YHBPE75F7qzREgUJiRS-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="180" as="sourcePoint" />
+            <mxPoint x="200" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5YHBPE75F7qzREgUJiRS-6" connectable="0" parent="5YHBPE75F7qzREgUJiRS-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Pull request" vertex="1">
+          <mxGeometry relative="1" x="0.5407" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-13" edge="1" parent="PQWFYQZCR_ROS43Q9JkL-9" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;fillColor=#FFCC99;entryX=0.575;entryY=0.986;entryDx=0;entryDy=0;entryPerimeter=0;" target="PQWFYQZCR_ROS43Q9JkL-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="159.25" y="740" as="sourcePoint" />
+            <mxPoint x="160" y="592" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5YHBPE75F7qzREgUJiRS-7" parent="PQWFYQZCR_ROS43Q9JkL-9" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;span style=&quot;color: rgb(153, 0, 0);&quot;&gt;GCP&lt;/span&gt; &amp;amp; &lt;span style=&quot;color: rgb(0, 102, 204);&quot;&gt;GKE&lt;/span&gt; APIs&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="160" x="65" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="5YHBPE75F7qzREgUJiRS-8" parent="PQWFYQZCR_ROS43Q9JkL-9" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;Google Cloud Console &amp;amp; Shell&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="210" x="308" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="5YHBPE75F7qzREgUJiRS-11" edge="1" parent="PQWFYQZCR_ROS43Q9JkL-9" source="5YHBPE75F7qzREgUJiRS-8" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="PQWFYQZCR_ROS43Q9JkL-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="260" y="615" as="sourcePoint" />
+            <mxPoint x="310" y="565" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-16" parent="PQWFYQZCR_ROS43Q9JkL-9" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="configure / create / manage / stop / delete objects" vertex="1">
+          <mxGeometry height="30" width="279" x="30" y="542" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;h1&gt;Kubernetes Project Diagram - Image v2 - Team 6&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="30" width="610" x="140" y="1021" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="CLI commands&lt;div&gt;gcloud, kubectl, ...&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="81" x="209" y="702" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="GUI actions &amp;amp; CLI commands in browser" vertex="1">
+          <mxGeometry height="30" width="90" x="321" y="702" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-15" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;fillColor=#FFCC99;entryX=0.371;entryY=0.998;entryDx=0;entryDy=0;entryPerimeter=0;" target="5YHBPE75F7qzREgUJiRS-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="427.59" y="780" as="sourcePoint" />
+            <mxPoint x="427" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-20" edge="1" parent="1" source="PQWFYQZCR_ROS43Q9JkL-18" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;fillColor=#FFCCCC;exitX=0.366;exitY=1.056;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="670" as="sourcePoint" />
+            <mxPoint x="160" y="780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-21" edge="1" parent="1" source="5YHBPE75F7qzREgUJiRS-8" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;fillColor=#FFCCCC;exitX=0.577;exitY=1.046;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="470" y="680" as="sourcePoint" />
+            <mxPoint x="470" y="780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Monitor with statistics, charts and dashboards" vertex="1">
+          <mxGeometry height="30" width="90" x="489" y="702" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Display and monitor gcloud objects in the local terminal" vertex="1">
+          <mxGeometry height="30" width="105" x="40" y="702" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#004C99;" value="Dockerfile" vertex="1">
+          <mxGeometry height="30" width="60" x="119" y="911" as="geometry" />
+        </mxCell>
+        <mxCell id="PQWFYQZCR_ROS43Q9JkL-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#4C0099;" value="app" vertex="1">
+          <mxGeometry height="30" width="60" x="119" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="0CR_xGPQwrgrwDi-pvdG-10" edge="1" parent="1" source="PQWFYQZCR_ROS43Q9JkL-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="0CR_xGPQwrgrwDi-pvdG-1" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.1425" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="927" />
+            </Array>
+            <mxPoint x="460" y="947" as="sourcePoint" />
+            <mxPoint x="480" y="890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0CR_xGPQwrgrwDi-pvdG-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Access to our deployed API&lt;div&gt;(curl, browser, ...)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="105" x="670" y="702" as="geometry" />
+        </mxCell>
+        <mxCell id="5YHBPE75F7qzREgUJiRS-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="External IP" vertex="1">
+          <mxGeometry height="30" width="81" x="660" y="550" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
